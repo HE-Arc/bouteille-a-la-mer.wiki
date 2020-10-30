@@ -9,7 +9,7 @@ composer install
 npm install
 cp .env.example .env
 ```
-Puis configurer le .env
+Then configure the `.env` file
 
 
 ## Start the web server
