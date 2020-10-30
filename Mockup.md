@@ -5,7 +5,7 @@
 # Sign in  
 ![Main page](maquettes/sign_in.PNG)  
 # Sign up  
-![Main page](maquettes/sign_up.PNG)  
+![Main page](maquettes/sign_up.png)  
 # Logged in  
 ![Main page](maquettes/logged_in.PNG)  
 # My conversations  
