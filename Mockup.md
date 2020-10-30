@@ -1,5 +1,5 @@
 # Logo  
-![Main page](../logo/logo.PNG) 
+![Main page](logo/logo.PNG) 
 # Main page  
 ![Main page](../maquettes/anonyme.PNG)  
 # Sign in  
